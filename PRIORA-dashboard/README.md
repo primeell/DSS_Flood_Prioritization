@@ -34,13 +34,6 @@ Lalu buka `http://127.0.0.1:8765/`. Jangan membuka `index.html` langsung melalui
 Semua aset aplikasi bersifat lokal. Setelah folder tersedia, demo lokal tidak
 memerlukan CDN atau koneksi internet.
 
-## Alur demo yang disarankan (3 menit)
-
-1. Perkenalkan PRIORA sebagai pusat kendali prioritas kesiapsiagaan banjir nasional.
-2. Jelaskan empat KPI utama dan cakupan pemantauan 514 kabupaten/kota.
-3. Gunakan kontrol eksplorasi untuk menunjukkan satu provinsi atau mencari wilayah.
-4. Pilih satu wilayah pada peta atau daftar Top 10 untuk membuka alasan prioritas.
-5. Tutup dengan perbedaan antara probabilitas risiko dan indeks prioritas intervensi.
 
 ## Fitur utama
 
@@ -82,13 +75,3 @@ PRIORA-dashboard/
 `priora_regions.geojson` adalah geometri boundary yang telah disederhanakan untuk
 visualisasi web, bukan untuk analisis spasial presisi.
 
-## Hosting dan QR code
-
-Untuk QR code yang dapat dipindai juri, unggah seluruh isi folder ke hosting statis
-seperti GitHub Pages atau Cloudflare Pages. Arahkan QR code ke URL HTTPS permanen
-hasil deployment. Komputer lokal tidak perlu menjalankan Python ketika dashboard
-sudah di-host; Python hanya diperlukan untuk demo lokal.
-
-Sebelum hari presentasi, uji URL dan QR code dari telepon yang tidak terhubung ke
-akun pengembang, lalu siapkan demo lokal sebagai cadangan apabila internet venue
-tidak stabil.
